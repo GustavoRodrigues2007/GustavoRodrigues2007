@@ -1,16 +1,40 @@
-## Hi there 👋
+# Gustavo Rodrigues
 
-<!--
-**GustavoRodrigues2007/GustavoRodrigues2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Full Stack Programmer
 
-Here are some ideas to get you started:
+I'm a software developer passionate about technology, web development, and building efficient digital solutions.  
+I enjoy creating modern applications, learning new technologies, and improving my skills every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on:
+- Full Stack Development
+- Backend Development with PHP & Java
+- Frontend Interfaces and UI Design
+- Database Management
+- Software Architecture
+
+---
+
+### 🚀 Languages and Tools
+
+<p align="left">
+
+<!-- Programming Languages -->
+<img src="https://skillicons.dev/icons?i=java,js,html,css,php" />
+
+<!-- Tools -->
+<img src="https://skillicons.dev/icons?i=vscode,git,github" />
+
+<!-- Databases / Others -->
+<img src="https://skillicons.dev/icons?i=mysql,docker" />
+
+</p>
+
+---
+
+### 💻 Development Environment
+
+- VS Code
+- Workbench
+- Docker
+- Git & GitHub
+- MySQL Database
